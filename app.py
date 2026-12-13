@@ -103,10 +103,9 @@ Use Markdown with these sections:
 3. Weekly plan: for each week give the focus, what to do, and a small practice task.
    If the duration is longer than 8 weeks, group the weeks in pairs.
 4. Final project.
-5. Free resources.
+5. Free resources: for each one, write only its name and a short line on what it helps with.
 6. A few tips.
-Use headings and bullet lists, not tables. Keep it concise.
-In the resources section, give names only. Never write URLs or mention that links are left out."""
+Use headings and bullet lists, not tables. Keep it concise."""
 
     response = client.chat.completions.create(
         model=MODEL,
