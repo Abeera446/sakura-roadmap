@@ -4,6 +4,8 @@
 
 I built this web app as part of the **Generative & Agentic AI Training** course offered by **PakAngels, HEC-NCEAC and PEC**.
 
+🌸 **[Try the live app here](https://sakura-roadmap.streamlit.app)** 🌸
+
 ## Purpose
 
 Starting a new skill can feel overwhelming: what should you learn first, and how much can you cover in the time you have? Sakura Roadmap turns your goal into a step-by-step, week-by-week plan.
